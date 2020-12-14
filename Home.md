@@ -1,3 +1,3 @@
-Welcome to the effective-train wiki!
+*   Welcome to the effective-train wiki!
 
 project is in
